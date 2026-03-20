@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BALODHI HEALTH &amp; FITNESS | Khurbura's #1 Transformation Gym</title>
+<!-- BEGIN: External Resources -->
+<!-- Google Font: Space Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="family"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#06f906', // Neon Green
+            dark: '#0a0a0a',
+            surface: '#171717',
+          },
+          fontFamily: {
+            sans: ['Space Grotesk', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '8px',
+          },
+          boxShadow: {
+            'neon': '0 0 15px rgba(6, 249, 6, 0.4)',
+            'neon-strong': '0 0 25px rgba(6, 249, 6, 0.6)',
+          }
+        }
+      }
+    }
+  </script>
+<!-- END: External Resources -->
+<style data-purpose="custom-utilities">
+    /* Custom glow and transition effects */
+    .glow-hover:hover {
+      box-shadow: 0 0 20px rgba(6, 249, 6, 0.8);
+      transform: translateY(-2px);
+    }
+    .text-glow {
+      text-shadow: 0 0 10px rgba(6, 249, 6, 0.5);
+    }
+    .bg-blur {
+      backdrop-filter: blur(8px);
+    }
+  </style>
+</head>
+<body class="bg-dark text-white font-sans selection:bg-primary selection:text-dark">
+<!-- BEGIN: Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-dark/80 bg-blur border-b border-white/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center">
+<span class="text-2xl font-bold tracking-tighter italic" style="">BALODHI <span class="text-primary">HEALTH &amp; FITNESS</span></span>
+</div>
+<div class="hidden md:block">
+<div class="ml-10 flex items-baseline space-x-8 uppercase text-sm font-semibold tracking-widest">
+<a class="hover:text-primary transition-colors" href="#home" style="">Home</a>
+<a class="hover:text-primary transition-colors" href="#membership" style="">Plans</a>
+<a class="hover:text-primary transition-colors" href="#trainers" style="">Trainers</a>
+<a class="hover:text-primary transition-colors" href="#gallery" style="">Results</a>
+<a class="hover:text-primary transition-colors" href="#contact" style="">Contact</a>
+</div>
+</div>
+<div>
+<a class="bg-primary text-dark font-bold py-2 px-6 rounded-custom glow-hover transition-all" href="#booking" style="">JOIN NOW</a>
+</div>
+</div>
+</div>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden" id="home">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 z-0">
+<img alt="Gym Interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0QBE30xANxpSUfOpmZ35lJMdyRZw7OByMKjmKsY1lGeGS7OCofQ4J38gDyxEy_32991K7GzoNWYrajr3wU2j10y_zDlzYCRstulk9utDcPOpPImn2IM8rNbPhWWaNc2Tmr602KjfFi8TQgbUbeh0GHwYA63RusQdyzC4D7bkx6TB1yEBTbxbrGh9e4CkY_nfGUde2TyMBIcQLKrLxLSnRr9ezNiFBYflY6w6pTxN1xdBVoJf8wTJSGg7dZsn7YCwT8JtkKjDz8tE" style=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/60 to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-5xl mx-auto pt-20">
+<span class="inline-block px-4 py-1 border border-primary text-primary text-sm font-bold uppercase tracking-[0.3em] mb-6 animate-pulse" style="">BEST IN THE AREA</span>
+<h1 class="text-5xl md:text-8xl font-bold uppercase leading-tight mb-8" style="">
+        Transform Your <span class="text-primary italic" style="">Body.</span><br/>Transform Your <span class="text-primary italic" style="">Life.</span>
+</h1>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<a class="w-full sm:w-auto bg-primary text-dark text-lg font-bold py-4 px-10 rounded-custom shadow-neon glow-hover transition-all" href="#booking" style="">Book Free Trial</a>
+<a class="w-full sm:w-auto border-2 border-primary text-primary text-lg font-bold py-4 px-10 rounded-custom hover:bg-primary hover:text-dark transition-all" href="tel:+911234567890" style="">Call Now</a>
+</div>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: Achievements Counter -->
+<section class="bg-primary py-12">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-dark text-center">
+<div class="flex flex-col" data-purpose="stat-item">
+<span class="text-5xl font-black mb-1" style="">100+</span>
+<span class="uppercase font-bold tracking-widest text-sm" style="">Happy Members</span>
+</div>
+<div class="flex flex-col border-y md:border-y-0 md:border-x border-dark/20 py-8 md:py-0" data-purpose="stat-item">
+<span class="text-5xl font-black mb-1" style="">3+</span>
+<span class="uppercase font-bold tracking-widest text-sm" style="">Years Experience</span>
+</div>
+<div class="flex flex-col" data-purpose="stat-item">
+<span class="text-5xl font-black mb-1" style="">1,000+</span>
+<span class="uppercase font-bold tracking-widest text-sm" style="">Kg Fat Lost</span>
+</div>
+</div>
+</section>
+<!-- END: Achievements Counter -->
+<!-- BEGIN: Membership Plans -->
+<section class="py-24 bg-dark" id="membership">
+<div class="max-w-7xl mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-bold uppercase mb-4" style="">Choose Your <span class="text-primary" style="">Plan</span></h2>
+<p class="text-gray-400" style="">Affordable pricing for elite fitness training.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Monthly Plan -->
+<div class="bg-surface p-8 rounded-custom border border-white/5 hover:border-primary/50 transition-all group">
+<h3 class="text-xl font-bold mb-4 uppercase" style="">Monthly</h3>
+<div class="mb-6">
+<span class="text-4xl font-bold" style="">₹1,499</span>
+<span class="text-gray-500" style="">/ month</span>
+</div>
+<ul class="space-y-4 mb-8 text-gray-400">
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Full Gym Access</li>
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Locker Facility</li>
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Cardio Section</li>
+</ul>
+<a class="block text-center w-full py-3 rounded-custom bg-white/10 group-hover:bg-primary group-hover:text-dark font-bold transition-all uppercase" href="https://wa.me/911234567890" style="">Join via WhatsApp</a>
+</div>
+<!-- Yearly Plan (Highlighted) -->
+<div class="bg-surface p-8 rounded-custom border-2 border-primary relative transform md:-translate-y-4 shadow-neon">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-dark font-bold px-4 py-1 text-xs rounded-full uppercase" style="">Most Popular</div>
+<h3 class="text-xl font-bold mb-4 uppercase" style="">Yearly</h3>
+<div class="mb-6">
+<span class="text-4xl font-bold" style="">₹11,999</span>
+<span class="text-gray-500" style="">/ year</span>
+</div>
+<ul class="space-y-4 mb-8 text-gray-400">
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Everything in 3-Month</li>
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Diet Consultation</li>
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Personal Training</li>
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Cross fit Area </li>
+</ul>
+<a class="block text-center w-full py-4 rounded-custom bg-primary text-dark font-black glow-hover transition-all uppercase" href="https://wa.me/911234567890" style="">Join via WhatsApp</a>
+</div>
+<!-- 3-Month Plan -->
+<div class="bg-surface p-8 rounded-custom border border-white/5 hover:border-primary/50 transition-all group">
+<h3 class="text-xl font-bold mb-4 uppercase" style="">3-Month</h3>
+<div class="mb-6">
+<span class="text-4xl font-bold" style="">₹3,499</span>
+<span class="text-gray-500" style="">/ 3 months</span>
+</div>
+<ul class="space-y-4 mb-8 text-gray-400">
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Everything in Monthly</li>
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Free Assessment</li>
+<li class="flex items-center gap-2" style=""><svg class="w-5 h-5 text-primary" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Group Yoga Access</li>
+</ul>
+<a class="block text-center w-full py-3 rounded-custom bg-white/10 group-hover:bg-primary group-hover:text-dark font-bold transition-all uppercase" href="https://wa.me/911234567890" style="">Join via WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Membership Plans -->
+<!-- BEGIN: Meet Our Trainers -->
+<section class="py-24 bg-surface" id="trainers">
+<div class="max-w-7xl mx-auto px-4">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+<div>
+<h2 class="text-4xl font-bold uppercase" style="">Our Elite <span class="text-primary" style="">Trainers</span></h2>
+<p class="text-gray-400" style="">Certified professionals to guide your journey.</p>
+</div>
+<div class="h-1 bg-primary w-32 hidden md:block mb-3"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Trainer 1 -->
+<div class="group relative overflow-hidden rounded-custom bg-dark border border-white/5">
+<img alt="Coach Shivam Tyagi" class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src=shivam.jpeg style=""/>
+<div class="p-6">
+<h4 class="text-xl font-bold uppercase" style="">Coach Shivam Tyagi</h4>
+<p class="text-primary text-sm font-semibold mb-3" style="">Strength &amp; Conditioning</p>
+<p class="text-gray-500 text-xs mb-4 italic" style="">8+ Years Experience</p>
+<button class="w-full py-2 border border-white/20 text-xs uppercase font-bold tracking-widest hover:bg-white hover:text-dark transition-all" style="">Book Session</button>
+</div>
+</div>
+<!-- Trainer 2 -->
+<div class="group relative overflow-hidden rounded-custom bg-dark border border-white/5">
+<img alt="Trainer Name" class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG4n0O23KPD1TVXKqYoyQlhHLOoZQ4Srk78wqgx69hCYF-WzEzFGMkMrGFB7E5j3oepqh9S6yMQ4sYfPjXOVpmlX_NY62F5MF82747gH5UZZC7DL7X3Se3EaYpgTR-VKn4vSy5jzQlugh5bfARJxQUJ_FV7u8ZrynWAQh8dRKskw41mBBHHLeIgvEDtgsy7ZXhm6b9ywSsSZSDtxxqFILwz5KffNV3XzS-l6jKKZSyF-b3TcXR_d5uNJNK-1-wgXATpJKHbijNjYI" style=""/>
+<div class="p-6">
+<h4 class="text-xl font-bold uppercase" style="">Sarah Mehra</h4>
+<p class="text-primary text-sm font-semibold mb-3" style="">Body Transformation</p>
+<p class="text-gray-500 text-xs mb-4 italic" style="">5+ Years Experience</p>
+<button class="w-full py-2 border border-white/20 text-xs uppercase font-bold tracking-widest hover:bg-white hover:text-dark transition-all" style="">Book Session</button>
+</div>
+</div>
+</section>
+<!-- END: Meet Our Trainers -->
+<!-- BEGIN: Transformation Gallery -->
+<section class="py-24 bg-dark overflow-hidden" id="gallery">
+<div class="max-w-7xl mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-bold uppercase mb-4 italic" style="">Real Results, <span class="text-primary" style="">Real People</span></h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Result 1 -->
+<div class="space-y-6">
+<div class="flex gap-1 overflow-hidden rounded-custom border-4 border-surface">
+<div class="relative w-1/2">
+<img alt="Before" class="w-full h-[400px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVRvQRmJtCarjDEgEJ1rZ4yjC8qDGBbT0gz_G0Orvf3q4JxpjPfmXHgzdBEQwL-_LlFq3E8rwuoQ8cKBYgZeJ5jTtJDNk_CmRBLKN5B4x0iX1wuCUlqqumenW5RuM9tltAISw-4_L2Rj3FeiMHdDu_ru630cC7hBAB-rCRHMVKrk2TlZJtPt_edX2l8DPJTeb25XUgZKF9zws5_Fzio-qQRfNNQeMKi5QMA_i0Gx25bDzXWwwBE6167SF-MqyZ1Tjz23t4I78LfIc" style=""/>
+<span class="absolute top-4 left-4 bg-dark/80 px-3 py-1 text-xs font-bold uppercase" style="">Before</span>
+</div>
+<div class="relative w-1/2">
+<img alt="After" class="w-full h-[400px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEDZfcwx6RSAMV-9nlMCCkCk1Z0s3vNBkQnWF9atwGelpnrp4Q7q2WSQP27wtPcvcrBtYnn9iHQOGLdOaG9dSalczQBlwqkAgKWSJpEqveVfhjkNhBHy7pHBdYpLvHUI4GTKeZ5JjJEFiXPQ3qjO30RmJuiRf9C6HW1834PEwF7IciJBKx_aPMybnygPm_fmDkpgEyiPCWCBmimeXjF7GDt3agV94nTrixV8jx66tyUEIJFlpKz20n3fpWU3UKvRvaLBsAq0cztbM" style=""/>
+<span class="absolute top-4 right-4 bg-primary text-dark px-3 py-1 text-xs font-bold uppercase" style="">After</span>
+</div>
+</div>
+<div class="bg-surface p-6 rounded-custom italic border-l-4 border-primary">
+<div class="flex text-primary mb-2" style="">★★★★★</div>
+<p class="text-gray-300" style="">"Lost 15kgs in just 3 months. The trainers at BALODHI HEALTH &amp; FITNESS are truly dedicated and help you stay on track with both diet and workout."</p>
+<h5 class="text-white font-bold mt-4" style="">- Aman Rawat</h5>
+</div>
+</div>
+<!-- Result 2 -->
+<div class="space-y-6">
+<div class="flex gap-1 overflow-hidden rounded-custom border-4 border-surface">
+<div class="relative w-1/2">
+<img alt="Before" class="w-full h-[400px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvKB9_c_s7yB5s1VlLCXzO8A2BLBmrXk9BflGx_SWd4cd3x0wtnHh52aKt6v4Hg5Tnb1KY-L3xxpL4uokShTqvP42Nij5PabTdjmr1i01X4dpC7J0xIJatPTSSIYUAZUJx3Uwvf7dMjPLjXu6bZR6aNU3xBjIs_BAh_FfZDqYRj1QhRuJ_NGCf2jJqrW0Aa-g-CHH86HSyBoBzXWruSkht2DhPOGQC9tfzzNevh-_PY0EOB-AEavJtFpS5TDvrKI7LrKyv3AVhR-I" style=""/>
+<span class="absolute top-4 left-4 bg-dark/80 px-3 py-1 text-xs font-bold uppercase" style="">Before</span>
+</div>
+<div class="relative w-1/2">
+<img alt="After" class="w-full h-[400px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC23-v2hCY7MzJqLe7rgDcH0zyx-_YaA_2uiwI6flS6cfEn4WdzkmOBzYUu8moLsC1qY4xHtSizXHnoYOZ3xwP-WXAOh9pmlKXeDcgRFH-e1AM5iU06QKAMZajglxfWZ9Nx6q5L7uuxE4m5uo_zPAVgs4lf37bfTiEE-zSsW-oZsFUaaRseSFJemVW1EU9OyB9OrE8NrHKy-ge5K0W1FNNIxWhESyl7GKisn-EYqRu0WmTHL-rJtqUUcB-xTuMfvd3lYVwhU4UmSU4" style=""/>
+<span class="absolute top-4 right-4 bg-primary text-dark px-3 py-1 text-xs font-bold uppercase" style="">After</span>
+</div>
+</div>
+<div class="bg-surface p-6 rounded-custom italic border-l-4 border-primary">
+<div class="flex text-primary mb-2" style="">★★★★★</div>
+<p class="text-gray-300" style="">"The best environment in Khurbura! The community is so supportive and the infrastructure is top-notch. Highly recommended."</p>
+<h5 class="text-white font-bold mt-4" style="">- Sneha Thapa</h5>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Transformation Gallery -->
+<!-- BEGIN: Free Trial Booking Form -->
+<section class="py-24 bg-surface relative overflow-hidden" id="booking">
+<!-- Decorative background element -->
+<div class="absolute -right-20 -bottom-20 text-[15rem] font-black text-white/[0.03] select-none pointer-events-none uppercase" style="">Fitness</div>
+<div class="max-w-3xl mx-auto px-4 relative z-10">
+<div class="bg-dark p-8 md:p-12 rounded-custom shadow-2xl border border-white/5">
+<div class="text-center mb-10">
+<h2 class="text-4xl font-bold uppercase mb-2" style="">Book Your <span class="text-primary italic" style="">Free Trial</span></h2>
+<p class="text-gray-400" style="">Take the first step towards a better you.</p>
+</div>
+<form class="space-y-6" data-purpose="trial-booking-form">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-gray-400 ml-1" style="">Full Name</label>
+<input class="w-full bg-surface border-none rounded-custom p-4 focus:ring-2 focus:ring-primary text-white" placeholder="Enter your name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-gray-400 ml-1" style="">Phone Number</label>
+<input class="w-full bg-surface border-none rounded-custom p-4 focus:ring-2 focus:ring-primary text-white" placeholder="+91 00000-00000" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-gray-400 ml-1" style="">Fitness Goal</label>
+<select class="w-full bg-surface border-none rounded-custom p-4 focus:ring-2 focus:ring-primary text-white">
+<option value="weight-loss">Weight Loss</option>
+<option value="muscle-gain">Muscle Gain</option>
+<option value="flexibility">Flexibility</option>
+<option value="general-health">General Health</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-gray-400 ml-1" style="">Preferred Time</label>
+<select class="w-full bg-surface border-none rounded-custom p-4 focus:ring-2 focus:ring-primary text-white">
+<option value="morning">Morning (5 AM - 10 AM)</option>
+<option value="evening">Evening (4 PM - 9 PM)</option>
+</select>
+</div>
+</div>
+<button class="w-full py-5 bg-primary text-dark font-black text-xl rounded-custom shadow-neon glow-hover transition-all uppercase mt-4" style="" type="submit">Submit Application</button>
+</form>
+</div>
+</div>
+</section>
+<!-- END: Free Trial Booking Form -->
+<!-- BEGIN: Location & Contact -->
+<section class="py-24 bg-dark" id="contact">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<!-- Contact Info -->
+<div>
+<h2 class="text-4xl font-bold uppercase mb-8" style="">Visit <span class="text-primary italic" style="">Our Facility</span></h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface rounded-custom text-primary">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h4 class="font-bold uppercase mb-1" style="">Location</h4>
+<p class="text-gray-400" style="">Shimla Bypass Road,Indraprasth Enclave,Majra,<br/>Dehradun, Uttarakhand - 248171</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface rounded-custom text-primary">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h4 class="font-bold uppercase mb-1" style="">Opening Hours</h4>
+<p class="text-gray-400" style="">Mon - Sat: 05:00 AM - 10:00 PM</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface rounded-custom text-primary">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h4 class="font-bold uppercase mb-1" style="">Contact</h4>
+<a class="text-gray-400 hover:text-primary transition-colors" href="tel:+911234567890" style="">+91 8077325245</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="h-96 bg-surface rounded-custom overflow-hidden border border-white/5 relative">
+<div class="absolute inset-0 flex items-center justify-center flex-col opacity-50">
+<svg class="w-16 h-16 text-primary mb-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<p class="font-bold uppercase tracking-widest text-sm text-center" style=""><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3444.897321725728!2d77.9938232754675!3d30.296984574797456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39092bfafc75abc1%3A0xde08642fb9c51e9!2sBalodhi%20Health%20%26%20Fitness!5e0!3m2!1sen!2sin!4v1772441325412!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+</div>
+<!-- Real map would go here -->
+<div class="w-full h-full bg-neutral-900 opacity-20"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Location & Contact -->
+<!-- BEGIN: Footer -->
+<footer class="bg-surface py-12 border-t border-white/5">
+<div class="max-w-7xl mx-auto px-4 text-center">
+<div class="text-2xl font-bold tracking-tighter italic mb-8" style="">BALODHI <span class="text-primary">HEALTH &amp; FITNESS</span></div>
+<div class="flex justify-center gap-8 mb-8">
+<a class="text-gray-400 hover:text-primary transition-colors uppercase text-xs font-black tracking-widest" href="#" style="">Instagram</a>
+<a class="text-gray-400 hover:text-primary transition-colors uppercase text-xs font-black tracking-widest" href="#" style="">Facebook</a>
+<a class="text-gray-400 hover:text-primary transition-colors uppercase text-xs font-black tracking-widest" href="#" style="">Twitter</a>
+</div>
+<p class="text-gray-600 text-sm" style="">© 2026 BALODHI HEALTH &amp; FITNESS Club Dehradun. All Rights Reserved. Built for Results.</p>
+</div>
+</footer>
+<!-- END: Footer -->
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 z-50 bg-[#25D366] p-4 rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center" href="https://wa.me/911234567890" style="">
+<svg class="w-8 h-8 text-white" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+</a>
+<!-- BEGIN: Logic Scripts -->
+<script data-purpose="form-handling">
+    document.querySelector('[data-purpose="trial-booking-form"]').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you! Your free trial request has been submitted. Our team will call you shortly.');
+    });
+  </script>
+<!-- END: Logic Scripts -->
+</body></html>
